@@ -6,5 +6,6 @@ include(
     "sealed-state",
     "collections-functional",
     "companion-and-objects",
-    "extension-functions"
+    "extension-functions",
+    "ktor-api"
 )

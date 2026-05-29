@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
   <component name="GradleSettings">
     <option name="linkedExternalProjectsSettings">
       <GradleProjectSettings>
@@ -11,6 +12,7 @@
             <option value="$PROJECT_DIR$/companion-and-objects" />
             <option value="$PROJECT_DIR$/data-classes" />
             <option value="$PROJECT_DIR$/extension-functions" />
+            <option value="$PROJECT_DIR$/ktor-api" />
             <option value="$PROJECT_DIR$/sealed-state" />
             <option value="$PROJECT_DIR$/val-vs-var" />
           </set>
